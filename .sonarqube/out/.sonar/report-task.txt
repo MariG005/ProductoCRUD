@@ -1,0 +1,6 @@
+projectKey=ProductoCRUD
+serverUrl=http://localhost:9000
+serverVersion=26.5.0.122743
+dashboardUrl=http://localhost:9000/dashboard?id=ProductoCRUD
+ceTaskId=53d50800-5c31-4a12-8215-9c2a063392ce
+ceTaskUrl=http://localhost:9000/api/ce/task?id=53d50800-5c31-4a12-8215-9c2a063392ce

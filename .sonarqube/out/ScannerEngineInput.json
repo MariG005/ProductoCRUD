@@ -1,0 +1,136 @@
+{
+  "scannerProperties": [
+    {
+      "key": "sonar.scanner.app",
+      "value": "ScannerMSBuild"
+    },
+    {
+      "key": "sonar.scanner.appVersion",
+      "value": "11.2.1"
+    },
+    {
+      "key": "sonar.scanner.bootstrapStartTime",
+      "value": "1779681614000"
+    },
+    {
+      "key": "sonar.projectKey",
+      "value": "ProductoCRUD"
+    },
+    {
+      "key": "sonar.working.directory",
+      "value": "C:\\Users\\Maria\\Downloads\\Actividad de la Guía de Trabajo No.4\\ProductoCRUD\\.sonarqube\\out\\.sonar"
+    },
+    {
+      "key": "sonar.projectBaseDir",
+      "value": "C:\\Users\\Maria\\Downloads\\Actividad de la Guía de Trabajo No.4\\ProductoCRUD"
+    },
+    {
+      "key": "sonar.pullrequest.cache.basepath",
+      "value": "C:\\Users\\Maria\\Downloads\\Actividad de la Guía de Trabajo No.4\\ProductoCRUD"
+    },
+    {
+      "key": "sonar.sources",
+      "value": "C:\\Users\\Maria\\Downloads\\Actividad de la Guía de Trabajo No.4\\ProductoCRUD\\.vs\\ProductoCRUD\\v18\\DocumentLayout.backup.json,C:\\Users\\Maria\\Downloads\\Actividad de la Guía de Trabajo No.4\\ProductoCRUD\\.vs\\ProductoCRUD\\v18\\DocumentLayout.json"
+    },
+    {
+      "key": "sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "sonar.modules",
+      "value": "A1B2C3D4-E5F6-7890-ABCD-EF1234567890,B2C3D4E5-F6A7-8901-BCDE-F12345678901"
+    },
+    {
+      "key": "A1B2C3D4-E5F6-7890-ABCD-EF1234567890.sonar.projectKey",
+      "value": "ProductoCRUD:A1B2C3D4-E5F6-7890-ABCD-EF1234567890"
+    },
+    {
+      "key": "A1B2C3D4-E5F6-7890-ABCD-EF1234567890.sonar.projectName",
+      "value": "ProductoCRUD"
+    },
+    {
+      "key": "A1B2C3D4-E5F6-7890-ABCD-EF1234567890.sonar.projectBaseDir",
+      "value": "C:\\Users\\Maria\\Downloads\\Actividad de la Guía de Trabajo No.4\\ProductoCRUD\\ProductoCRUD"
+    },
+    {
+      "key": "A1B2C3D4-E5F6-7890-ABCD-EF1234567890.sonar.working.directory",
+      "value": "C:\\Users\\Maria\\Downloads\\Actividad de la Guía de Trabajo No.4\\ProductoCRUD\\.sonarqube\\out\\.sonar\\mod0"
+    },
+    {
+      "key": "A1B2C3D4-E5F6-7890-ABCD-EF1234567890.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "A1B2C3D4-E5F6-7890-ABCD-EF1234567890.sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "A1B2C3D4-E5F6-7890-ABCD-EF1234567890.sonar.sources",
+      "value": "C:\\Users\\Maria\\Downloads\\Actividad de la Guía de Trabajo No.4\\ProductoCRUD\\ProductoCRUD\\Producto.cs,C:\\Users\\Maria\\Downloads\\Actividad de la Guía de Trabajo No.4\\ProductoCRUD\\ProductoCRUD\\ProductoService.cs,C:\\Users\\Maria\\Downloads\\Actividad de la Guía de Trabajo No.4\\ProductoCRUD\\ProductoCRUD\\Program.cs,C:\\Users\\Maria\\Downloads\\Actividad de la Guía de Trabajo No.4\\ProductoCRUD\\ProductoCRUD\\obj\\ProductoCRUD.csproj.nuget.dgspec.json,C:\\Users\\Maria\\Downloads\\Actividad de la Guía de Trabajo No.4\\ProductoCRUD\\ProductoCRUD\\obj\\project.assets.json,C:\\Users\\Maria\\Downloads\\Actividad de la Guía de Trabajo No.4\\ProductoCRUD\\ProductoCRUD\\bin\\Debug\\net8.0\\ProductoCRUD.deps.json,C:\\Users\\Maria\\Downloads\\Actividad de la Guía de Trabajo No.4\\ProductoCRUD\\ProductoCRUD\\bin\\Debug\\net8.0\\ProductoCRUD.runtimeconfig.json"
+    },
+    {
+      "key": "A1B2C3D4-E5F6-7890-ABCD-EF1234567890.sonar.cs.analyzer.projectOutPaths",
+      "value": "C:\\Users\\Maria\\Downloads\\Actividad de la Guía de Trabajo No.4\\ProductoCRUD\\.sonarqube\\out\\0"
+    },
+    {
+      "key": "A1B2C3D4-E5F6-7890-ABCD-EF1234567890.sonar.cs.roslyn.reportFilePaths",
+      "value": "C:\\Users\\Maria\\Downloads\\Actividad de la Guía de Trabajo No.4\\ProductoCRUD\\.sonarqube\\out\\0\\Issues.json"
+    },
+    {
+      "key": "A1B2C3D4-E5F6-7890-ABCD-EF1234567890.sonar.cs.scanner.telemetry",
+      "value": "C:\\Users\\Maria\\Downloads\\Actividad de la Guía de Trabajo No.4\\ProductoCRUD\\.sonarqube\\out\\0\\Telemetry.json"
+    },
+    {
+      "key": "B2C3D4E5-F6A7-8901-BCDE-F12345678901.sonar.projectKey",
+      "value": "ProductoCRUD:B2C3D4E5-F6A7-8901-BCDE-F12345678901"
+    },
+    {
+      "key": "B2C3D4E5-F6A7-8901-BCDE-F12345678901.sonar.projectName",
+      "value": "ProductoCRUD.Tests"
+    },
+    {
+      "key": "B2C3D4E5-F6A7-8901-BCDE-F12345678901.sonar.projectBaseDir",
+      "value": "C:\\Users\\Maria\\Downloads\\Actividad de la Guía de Trabajo No.4\\ProductoCRUD\\ProductoCRUD.Tests"
+    },
+    {
+      "key": "B2C3D4E5-F6A7-8901-BCDE-F12345678901.sonar.working.directory",
+      "value": "C:\\Users\\Maria\\Downloads\\Actividad de la Guía de Trabajo No.4\\ProductoCRUD\\.sonarqube\\out\\.sonar\\mod1"
+    },
+    {
+      "key": "B2C3D4E5-F6A7-8901-BCDE-F12345678901.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "B2C3D4E5-F6A7-8901-BCDE-F12345678901.sonar.sources",
+      "value": ""
+    },
+    {
+      "key": "B2C3D4E5-F6A7-8901-BCDE-F12345678901.sonar.tests",
+      "value": "C:\\Users\\Maria\\Downloads\\Actividad de la Guía de Trabajo No.4\\ProductoCRUD\\ProductoCRUD.Tests\\obj\\ProductoCRUD.Tests.csproj.nuget.dgspec.json,C:\\Users\\Maria\\Downloads\\Actividad de la Guía de Trabajo No.4\\ProductoCRUD\\ProductoCRUD.Tests\\obj\\project.assets.json,C:\\Users\\Maria\\Downloads\\Actividad de la Guía de Trabajo No.4\\ProductoCRUD\\ProductoCRUD.Tests\\bin\\Debug\\net8.0\\ProductoCRUD.deps.json,C:\\Users\\Maria\\Downloads\\Actividad de la Guía de Trabajo No.4\\ProductoCRUD\\ProductoCRUD.Tests\\bin\\Debug\\net8.0\\ProductoCRUD.runtimeconfig.json,C:\\Users\\Maria\\Downloads\\Actividad de la Guía de Trabajo No.4\\ProductoCRUD\\ProductoCRUD.Tests\\bin\\Debug\\net8.0\\ProductoCRUD.Tests.deps.json,C:\\Users\\Maria\\Downloads\\Actividad de la Guía de Trabajo No.4\\ProductoCRUD\\ProductoCRUD.Tests\\bin\\Debug\\net8.0\\ProductoCRUD.Tests.runtimeconfig.json,C:\\Users\\Maria\\Downloads\\Actividad de la Guía de Trabajo No.4\\ProductoCRUD\\ProductoCRUD.Tests\\ProductoServiceTests.cs"
+    },
+    {
+      "key": "B2C3D4E5-F6A7-8901-BCDE-F12345678901.sonar.cs.analyzer.projectOutPaths",
+      "value": "C:\\Users\\Maria\\Downloads\\Actividad de la Guía de Trabajo No.4\\ProductoCRUD\\.sonarqube\\out\\1"
+    },
+    {
+      "key": "B2C3D4E5-F6A7-8901-BCDE-F12345678901.sonar.cs.roslyn.reportFilePaths",
+      "value": "C:\\Users\\Maria\\Downloads\\Actividad de la Guía de Trabajo No.4\\ProductoCRUD\\.sonarqube\\out\\1\\Issues.json"
+    },
+    {
+      "key": "B2C3D4E5-F6A7-8901-BCDE-F12345678901.sonar.cs.scanner.telemetry",
+      "value": "C:\\Users\\Maria\\Downloads\\Actividad de la Guía de Trabajo No.4\\ProductoCRUD\\.sonarqube\\out\\1\\Telemetry.json"
+    },
+    {
+      "key": "sonar.token",
+      "value": "***"
+    },
+    {
+      "key": "sonar.host.url",
+      "value": "http://localhost:9000"
+    },
+    {
+      "key": "sonar.visualstudio.enable",
+      "value": "false"
+    }
+  ]
+}

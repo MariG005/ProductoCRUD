@@ -1,0 +1,3 @@
+﻿C:\Users\Maria\Downloads\Actividad de la Guía de Trabajo No.4\ProductoCRUD\ProductoCRUD\Producto.cs
+C:\Users\Maria\Downloads\Actividad de la Guía de Trabajo No.4\ProductoCRUD\ProductoCRUD\ProductoService.cs
+C:\Users\Maria\Downloads\Actividad de la Guía de Trabajo No.4\ProductoCRUD\ProductoCRUD\Program.cs

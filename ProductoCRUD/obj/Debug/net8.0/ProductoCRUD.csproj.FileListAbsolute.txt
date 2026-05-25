@@ -1,0 +1,14 @@
+C:\Users\Maria\Downloads\Actividad de la Guía de Trabajo No.4\ProductoCRUD\ProductoCRUD\bin\Debug\net8.0\ProductoCRUD.exe
+C:\Users\Maria\Downloads\Actividad de la Guía de Trabajo No.4\ProductoCRUD\ProductoCRUD\bin\Debug\net8.0\ProductoCRUD.deps.json
+C:\Users\Maria\Downloads\Actividad de la Guía de Trabajo No.4\ProductoCRUD\ProductoCRUD\bin\Debug\net8.0\ProductoCRUD.runtimeconfig.json
+C:\Users\Maria\Downloads\Actividad de la Guía de Trabajo No.4\ProductoCRUD\ProductoCRUD\bin\Debug\net8.0\ProductoCRUD.dll
+C:\Users\Maria\Downloads\Actividad de la Guía de Trabajo No.4\ProductoCRUD\ProductoCRUD\bin\Debug\net8.0\ProductoCRUD.pdb
+C:\Users\Maria\Downloads\Actividad de la Guía de Trabajo No.4\ProductoCRUD\ProductoCRUD\obj\Debug\net8.0\ProductoCRUD.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Maria\Downloads\Actividad de la Guía de Trabajo No.4\ProductoCRUD\ProductoCRUD\obj\Debug\net8.0\ProductoCRUD.AssemblyInfoInputs.cache
+C:\Users\Maria\Downloads\Actividad de la Guía de Trabajo No.4\ProductoCRUD\ProductoCRUD\obj\Debug\net8.0\ProductoCRUD.AssemblyInfo.cs
+C:\Users\Maria\Downloads\Actividad de la Guía de Trabajo No.4\ProductoCRUD\ProductoCRUD\obj\Debug\net8.0\ProductoCRUD.csproj.CoreCompileInputs.cache
+C:\Users\Maria\Downloads\Actividad de la Guía de Trabajo No.4\ProductoCRUD\ProductoCRUD\obj\Debug\net8.0\ProductoCRUD.dll
+C:\Users\Maria\Downloads\Actividad de la Guía de Trabajo No.4\ProductoCRUD\ProductoCRUD\obj\Debug\net8.0\refint\ProductoCRUD.dll
+C:\Users\Maria\Downloads\Actividad de la Guía de Trabajo No.4\ProductoCRUD\ProductoCRUD\obj\Debug\net8.0\ProductoCRUD.pdb
+C:\Users\Maria\Downloads\Actividad de la Guía de Trabajo No.4\ProductoCRUD\ProductoCRUD\obj\Debug\net8.0\ProductoCRUD.genruntimeconfig.cache
+C:\Users\Maria\Downloads\Actividad de la Guía de Trabajo No.4\ProductoCRUD\ProductoCRUD\obj\Debug\net8.0\ref\ProductoCRUD.dll

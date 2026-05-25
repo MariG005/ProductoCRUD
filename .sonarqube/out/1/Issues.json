@@ -1,0 +1,76 @@
+{
+  "$schema": "http://json.schemastore.org/sarif-1.0.0",
+  "version": "1.0.0",
+  "runs": [
+    {
+      "tool": {
+        "name": "Compilador de Microsoft (R) Visual C#",
+        "version": "5.3.0.0",
+        "fileVersion": "5.3.0-2.26219.105 (c23858a6d860abe3ca94f9ac630c3e61b2625664)",
+        "semanticVersion": "5.3.0",
+        "language": "es-MX"
+      },
+      "results": [
+        {
+          "ruleId": "S3431",
+          "level": "warning",
+          "message": "Replace the 'ExpectedException' attribute with a throw assertion or a try/catch block.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///C:/Users/Maria/Downloads/Actividad%20de%20la%20Gu%C3%ADa%20de%20Trabajo%20No.4/ProductoCRUD/ProductoCRUD.Tests/ProductoServiceTests.cs",
+                "region": {
+                  "startLine": 173,
+                  "startColumn": 10,
+                  "endLine": 173,
+                  "endColumn": 54
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "S3431",
+          "level": "warning",
+          "message": "Replace the 'ExpectedException' attribute with a throw assertion or a try/catch block.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///C:/Users/Maria/Downloads/Actividad%20de%20la%20Gu%C3%ADa%20de%20Trabajo%20No.4/ProductoCRUD/ProductoCRUD.Tests/ProductoServiceTests.cs",
+                "region": {
+                  "startLine": 185,
+                  "startColumn": 10,
+                  "endLine": 185,
+                  "endColumn": 54
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        }
+      ],
+      "rules": {
+        "S3431": {
+          "id": "S3431",
+          "shortDescription": "\"[ExpectedException]\" should not be used",
+          "fullDescription": "It should be clear to a casual reader what code a test is testing and what results are expected. Unfortunately, that’s not usually the case with the ExpectedException attribute since an exception could be thrown from almost any line in the method.",
+          "defaultLevel": "warning",
+          "properties": {
+            "category": "Major Code Smell",
+            "isEnabledByDefault": true,
+            "tags": [
+              "C#",
+              "TestSourceScope",
+              "SonarWay"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

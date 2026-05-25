@@ -1,0 +1,19 @@
+Ç
+vC:\Users\Maria\Downloads\Actividad de la Gu√≠a de Trabajo No.4\ProductoCRUD\ProductoCRUD.Tests\ProductoServiceTests.csProductoCRUD.TestsT
+'ProductoCRUD.Tests.ProductoServiceTests)Crear_ProductoValido_RetornaProductoConIdQ
+'ProductoCRUD.Tests.ProductoServiceTests&Crear_VariosProductos_IdsIncrementalesS
+'ProductoCRUD.Tests.ProductoServiceTests(Crear_NombreVacio_LanzaArgumentExceptionV
+'ProductoCRUD.Tests.ProductoServiceTests+Crear_PrecioNegativo_LanzaArgumentExceptionX
+'ProductoCRUD.Tests.ProductoServiceTests-Crear_CantidadNegativa_LanzaArgumentExceptionV
+'ProductoCRUD.Tests.ProductoServiceTests+ObtenerTodos_SinProductos_RetornaListaVaciaQ
+'ProductoCRUD.Tests.ProductoServiceTests&ObtenerTodos_ConProductos_RetornaTodosS
+'ProductoCRUD.Tests.ProductoServiceTests(ObtenerPorId_IdExistente_RetornaProducto_
+'ProductoCRUD.Tests.ProductoServiceTests4ObtenerPorId_IdInexistente_LanzaKeyNotFoundException^
+'ProductoCRUD.Tests.ProductoServiceTests3Actualizar_ProductoExistente_ActualizaCorrectamentec
+'ProductoCRUD.Tests.ProductoServiceTests8Actualizar_ProductoInexistente_LanzaKeyNotFoundExceptionX
+'ProductoCRUD.Tests.ProductoServiceTests-Actualizar_NombreVacio_LanzaArgumentException[
+'ProductoCRUD.Tests.ProductoServiceTests0Actualizar_PrecioNegativo_LanzaArgumentExceptionZ
+'ProductoCRUD.Tests.ProductoServiceTests/Eliminar_ProductoExistente_EliminaCorrectamentea
+'ProductoCRUD.Tests.ProductoServiceTests6Eliminar_ProductoInexistente_LanzaKeyNotFoundExceptionQ
+'ProductoCRUD.Tests.ProductoServiceTests&Eliminar_UnoDeTres_ListaConDosProdutosU
+'ProductoCRUD.Tests.ProductoServiceTests*Persistencia_CrearYRecargar_DatosCoinciden
